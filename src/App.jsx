@@ -3,7 +3,7 @@ import { useState } from 'react';
 import ReactMarkdown from 'react-markdown';
 import './App.css';
 
-function App() {
+function App({ onLogout }) {
   const [activePage, setActivePage] = useState('Dashboard');
 
   const [profile, setProfile] = useState({
@@ -276,6 +276,9 @@ const handleEvaluateAnswer = async () => {
             <p>{profile.branch}</p>
           </div>
         </div>
+
+        <button type="button" className="dashboard-logout" onClick={onLogout}> Logout </button>
+        
       </aside>
 
       <main className="main-content">

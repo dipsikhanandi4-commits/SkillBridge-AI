@@ -12,8 +12,6 @@ export default function DashboardPage() {
     <Suspense fallback={<p>Loading your dashboard…</p>}>
       {/* key remounts App when a different student logs in */}
       <App key={user.email} user={user} onLogout={logout} />
-      {/* Remove once your sidebar's Logout calls onLogout */}
-      <button className="sb-logout" onClick={logout}>Logout</button>
     </Suspense>
   )
 }

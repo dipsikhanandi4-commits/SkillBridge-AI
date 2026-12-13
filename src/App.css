@@ -588,3 +588,21 @@ footer {
     padding: 17px;
   }
 }
+
+.dashboard-logout {
+  margin-top: 16px;
+  padding: 12px 16px;
+  border: 1px solid #e3d9ed;
+  border-radius: 10px;
+  background: #f0e5ff;
+  color: #5900b8;
+  font-size: 14px;
+  font-weight: 600;
+  width: 100%;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.dashboard-logout:hover {
+  background: #e4d4fc;
+}
