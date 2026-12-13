@@ -72,7 +72,7 @@ const handleAnalyzeSkills = async () => {
 
   try {
     const response = await fetch(
-      "http://localhost:5000/api/analyze-skills",
+      "/api/analyze-skills",
       {
         method: "POST",
         headers: {
@@ -108,7 +108,7 @@ const handleGenerateRoadmap = async () => {
 
   try {
     const response = await fetch(
-      "http://localhost:5000/api/generate-roadmap",
+      "/api/generate-roadmap",
       {
         method: "POST",
         headers: {
@@ -144,7 +144,7 @@ const requestInterviewQuestion = async (previousQuestions) => {
 
   try {
     const response = await fetch(
-      "http://localhost:5000/api/interview-question",
+      "/api/interview-question",
       {
         method: "POST",
         headers: {
@@ -208,7 +208,7 @@ const handleEvaluateAnswer = async () => {
 
   try {
     const response = await fetch(
-      "http://localhost:5000/api/evaluate-answer",
+      "/api/evaluate-answer",
       {
         method: "POST",
         headers: {
