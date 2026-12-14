@@ -72,7 +72,7 @@ const handleAnalyzeSkills = async () => {
 
   try {
     const response = await fetch(
-      "/api/analyze-skills",
+      "https://skillbridge-ai-backend-2uuj.onrender.com/api/analyze-skills",
       {
         method: "POST",
         headers: {
@@ -108,7 +108,7 @@ const handleGenerateRoadmap = async () => {
 
   try {
     const response = await fetch(
-      "/api/generate-roadmap",
+      "https://skillbridge-ai-backend-2uuj.onrender.com/api/generate-roadmap",
       {
         method: "POST",
         headers: {
@@ -144,7 +144,7 @@ const requestInterviewQuestion = async (previousQuestions) => {
 
   try {
     const response = await fetch(
-      "/api/interview-question",
+      "https://skillbridge-ai-backend-2uuj.onrender.com/api/interview-question",
       {
         method: "POST",
         headers: {
@@ -208,7 +208,7 @@ const handleEvaluateAnswer = async () => {
 
   try {
     const response = await fetch(
-      "/api/evaluate-answer",
+      "https://skillbridge-ai-backend-2uuj.onrender.com/api/evaluate-answer",
       {
         method: "POST",
         headers: {
